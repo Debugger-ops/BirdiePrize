@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "supabase": "npm:@supabase/supabase-js@2.57.2",
+    "stripe": "https://esm.sh/stripe@18.5.0"
+  }
+}
